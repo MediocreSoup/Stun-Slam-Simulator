@@ -4,7 +4,9 @@ This mod tells you the exact sub tick timing of your stun slams inputs to help y
 
 This is an information mod and does not affect gameplay. That being said it is NOT allowed in tier tests.
 
-<img width="1920" height="1080" alt="2026-04-21_17 46 03" src="https://github.com/user-attachments/assets/be2c47d5-bc26-4214-bfb8-25bae62734b6" />
+<img width="480" height="270" alt="2026-09-02_17 06 42" src="https://github.com/user-attachments/assets/6d957d7b-cedf-4a2e-a1cc-3710957787b1" />
+
+<img width="480" height="270" alt="2026-04-21_17 46 03" src="https://github.com/user-attachments/assets/be2c47d5-bc26-4214-bfb8-25bae62734b6" />
 
 ## Downloading
 
