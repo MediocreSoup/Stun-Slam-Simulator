@@ -8,6 +8,9 @@ This is an information mod and does not affect gameplay. That being said it is N
 
 <img width="480" height="270" alt="2026-04-21_17 46 03" src="https://github.com/user-attachments/assets/be2c47d5-bc26-4214-bfb8-25bae62734b6" />
 
+<img width="448" height="192" alt="2026-09-02_17 06 43" src="https://github.com/user-attachments/assets/3cf67018-53f2-4dd4-8f5d-5df22ffb56ba" />
+
+
 ## Downloading
 
 * Find the releases section on the right panel
