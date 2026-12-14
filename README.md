@@ -2,7 +2,7 @@
 
 This mod tells you the exact sub tick timing of your stun slams inputs to help you perfect your timing. (1.21.11 only!!)
 
-This is an information mod and does not affect gameplay. That being said it is NOT allowed in tier tests.
+This is an information mod and does not affect gameplay. That being said it is NOT allowed in tier tests or most casual queues (confirmed not allowed in: PVPHq).
 
 <img width="480" height="270" alt="2026-09-02_17 06 42" src="https://github.com/user-attachments/assets/6d957d7b-cedf-4a2e-a1cc-3710957787b1" />
 
